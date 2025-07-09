@@ -22,10 +22,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" dir="" className={poppins.className}>
-      <head>
-      <link rel="icon" href="public/HednorLogocopy.png" type="image/png" />
-
-      </head>
+   <head>
+  <title>Hednor</title>
+  <link rel="icon" href="/HednorLogocopy.png" type="image/png" />
+</head>
       <body className="bg-white text-base dark:bg-neutral-900 text-neutral-900 dark:text-neutral-200">
         <SiteHeader />
         {children}
